@@ -1,10 +1,11 @@
 # A Quantum Longest Common Substring Implementation
-This repository is related to the upcoming paper 
-> *Riccardo Cantone, Giuseppe Falci, Simone Faro, Luigi Giannelli, Arianna Pavone, Damiano Trovato, Caterina Viola,
-> Quantum LCS in Practice: Circuits, Optimizations, and Evaluation*.
+This repository contains the official code from the paper
+> Riccardo Cantone, Giuseppe Falci, Simone Faro, Luigi Giannelli, Arianna Pavone, Damiano Trovato, and Caterina Viola. 2026. Quantum LCS in Practice: Circuits, Optimizations, and Evaluation. In Proceedings of the 35th International Symposium on High-Performance Parallel and Distributed Computing (HPDC '26). Association for Computing Machinery, New York, NY, USA, 691–698. https://doi.org/10.1145/3806645.3816161
+> Abstract:
+> 
+> We present a full-scale implementation and experimental evaluation of a quantum algorithm for the Longest Common Substring (LCS) problem in the circuit model, bridging the gap between recent theoretical advances and practical realization. Building upon a previously proposed $\tilde{O}(\sqrt{n})$ depth quantum circuit, we develop a modular implementation in Qiskit that supports non-binary alphabets and incorporates several key enhancements, including a deterministic BBHT-inspired Grover search, domain expansion via ancillary qubits to stabilize amplitude amplification, and circuit-level optimizations that reduce overhead. Our approach is validated through an extensive experimental campaign over a binary alphabet augmented with two termination symbols and length 16 demonstrating an overall accuracy of 98.4%. The results show that errors are both rare and small, with a consistent conservative bias toward underestimation, and that the algorithm maintains high performance across a wide range of input configurations. We further analyze the behavior of the algorithm under realistic noise models, showing a progressive degradation of accuracy and identifying a structural asymmetry in the error patterns induced by the oracle. These findings provide concrete evidence that circuit-based quantum algorithms for string processing can achieve reliable behavior in ideal settings, while highlighting key challenges for their deployment on noisy quantum devices.
 
-for the [QUASAR26](https://sites.google.com/view/quasar26) conference, 
-which is about an actual implementation of the Quantum Longest Common Substring algorithm, from the paper
+which is about an implementation of the Quantum Longest Common Substring algorithm, from the paper
 
 > *Domenico Cantone, Simone Faro, Arianna Pavone, Caterina Viola,
   Quantum algorithms for longest common and palindromic substrings in the circuit model*.
